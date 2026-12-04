@@ -36,6 +36,7 @@
 #define VOICEUI_INTERFACE_UTILS_H
 
 #include <memory>
+#include <cstdlib>
 #include <cstring>
 
 #include "ListenSoundModelLib.h"
